@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La domanda extra</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="extra-page">
+
+    <main class="game-container">
+
+        <header class="header">
+            <h1>LA SFIDA CONTINUA</h1>
+            <p>Un'ultima domanda...</p>
+        </header>
+
+        <section class="game-card">
+            <div class="card-content">
+
+                <span class="section-label">CAMPOLI</span>
+
+                <h2>Domanda extra</h2>
+                <p class="riddle-text">Che cosa hanno vinto i Sommonte?</p>
+
+                <div class="divider"></div>
+
+                <form id="extraAnswerForm" novalidate>
+                    <label for="extraAnswerInput" class="sr-only">
+                        Inserisci la risposta
+                    </label>
+
+                    <input
+                        type="text"
+                        id="extraAnswerInput"
+                        placeholder="Scrivi la risposta..."
+                        autocomplete="off"
+                        spellcheck="false"
+                    >
+
+                    <button type="submit" id="extraSubmitButton">
+                        CONFERMA
+                    </button>
+                </form>
+
+                <p id="extraFeedback" class="feedback" role="status" aria-live="polite"></p>
+
+                <section class="bonus-prize" id="bonusPrize" aria-labelledby="bonusPrizeTitle" hidden>
+                    <p class="bonus-prize-title" id="bonusPrizeTitle">Componete l'indirizzo completo</p>
+                    <p class="bonus-prize-address">
+                        <span id="bonusPrizeAddress">www.ethyms.github</span>
+                        <span class="address-ellipsis" aria-hidden="true">...</span>
+                    </p>
+                    <button type="button" class="copy-address-button" id="copyBonusAddressButton">
+                        COPIA
+                    </button>
+                    <p class="copy-feedback" id="copyBonusAddressFeedback" role="status" aria-live="polite"></p>
+                </section>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="extra.js"></script>
+
+</body>
+
+</html>

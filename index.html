@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La sfida dei 5 enigmi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <!-- INTESTAZIONE -->
+        <header class="header">
+
+            <h1>LA SFIDA DEI 5 ENIGMI</h1>
+
+            <p>
+                Risolvi tutti gli enigmi per scoprire la sorpresa!
+            </p>
+
+        </header>
+
+
+        <!-- PROGRESSO -->
+        <div class="progress-section">
+
+            <div class="progress-info">
+
+                <span id="questionCounter">
+                    1 / 5
+                </span>
+
+                <span id="progressPercentage">
+                    0%
+                </span>
+
+            </div>
+
+            <div
+                class="progress-container"
+                role="progressbar"
+                aria-label="Avanzamento del gioco"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+                id="progressContainer"
+            >
+
+                <div
+                    class="progress-bar"
+                    id="progressBar">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- AREA DI GIOCO -->
+        <section id="gamePanel" class="game-card">
+
+            <div class="card-content">
+
+                <span class="section-label">
+                    CAMPOLI
+                </span>
+
+                <h2>Indovinello</h2>
+
+                <p id="riddleText" class="riddle-text"></p>
+
+                <div class="divider"></div>
+
+                <h2>Soluzione</h2>
+
+                <!-- CASELLE DELLA SOLUZIONE -->
+                <div
+                    id="answerSlots"
+                    class="answer-slots"
+                    aria-hidden="true">
+                </div>
+
+                <!-- INPUT -->
+                <form id="answerForm" novalidate>
+
+                    <label for="answerInput" class="sr-only">
+                        Inserisci la soluzione
+                    </label>
+
+                    <input
+                        type="text"
+                        id="answerInput"
+                        placeholder="Scrivi la soluzione..."
+                        autocomplete="off"
+                        autocapitalize="characters"
+                        spellcheck="false"
+                    >
+
+                    <button
+                        type="submit"
+                        id="submitButton">
+
+                        CONFERMA
+
+                    </button>
+
+                </form>
+
+                <!-- MESSAGGIO DI FEEDBACK -->
+                <p
+                    id="feedback"
+                    class="feedback"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCHERMATA FINALE -->
+        <section
+            id="victoryPanel"
+            class="game-card victory-card"
+            hidden>
+
+            <div class="card-content">
+
+                <div class="victory-icon">🏆</div>
+
+                <h1>HAI VINTO!</h1>
+
+                <p class="victory-message">
+                    COMPLIMENTI!
+                </p>
+
+                <div class="divider"></div>
+
+                <h2>Riscatta il regalo!</h2>
+
+                <p>
+                    Scansiona il QR Code.
+                </p>
+
+                <img
+                    src="assets/qr-code.png"
+                    alt="QR Code della sorpresa"
+                    id="qrCode"
+                >
+
+                <p id="qrError" hidden>
+                    QR Code non disponibile.
+                </p>
+
+                <a class="continue-button" href="extra.html">
+                    CONTINUA
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
